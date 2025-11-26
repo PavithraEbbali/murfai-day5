@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Charlie",
+        "company": null,
+        "email": "Charlie@yahoo.com",
+        "role": null,
+        "use_case": "General overview of Cloud Computing",
+        "team_size": null,
+        "timeline": null,
+        "timestamp": "2025-11-26T22:21:55.484734"
+    },
+    {
+        "name": "Jhansi",
+        "company": "Cypherbot",
+        "email": "jhansi@yahoo.com",
+        "role": "developer",
+        "use_case": "cloud computing course",
+        "team_size": null,
+        "timeline": null,
+        "timestamp": "2025-11-26T22:39:29.017757"
+    }
+
+]
